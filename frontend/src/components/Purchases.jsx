@@ -19,7 +19,7 @@ function Purchases() {
 
   const loadProducts = () => {
     axios
-      .get("http://127.0.0.1:8000/products")
+      .get("https://inventory-stock-management-system-40oz.onrender.com/products")
       .then((response) => {
         setProducts(response.data);
       })
@@ -30,7 +30,7 @@ function Purchases() {
 
   const loadSuppliers = () => {
     axios
-      .get("http://127.0.0.1:8000/suppliers")
+      .get("https://inventory-stock-management-system-40oz.onrender.com/suppliers")
       .then((response) => {
         setSuppliers(response.data);
       })
@@ -41,7 +41,7 @@ function Purchases() {
 
   const loadPurchases = () => {
     axios
-      .get("http://127.0.0.1:8000/purchases")
+      .get("https://inventory-stock-management-system-40oz.onrender.com/purchases")
       .then((response) => {
         setPurchases(response.data);
       })
@@ -52,7 +52,7 @@ function Purchases() {
 
   const addPurchase = () => {
     axios
-      .post("http://127.0.0.1:8000/purchases", {
+      .post("https://inventory-stock-management-system-40oz.onrender.com/purchases", {
         product_id: purchaseProductId,
         supplier_id: purchaseSupplierId,
         quantity: purchaseQuantity,

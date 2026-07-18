@@ -13,7 +13,7 @@ function Suppliers() {
 
   const loadSuppliers = () => {
     axios
-      .get("http://127.0.0.1:8000/suppliers")
+      .get("https://inventory-stock-management-system-40oz.onrender.com/suppliers")
       .then((response) => {
         setSuppliers(response.data);
       })
@@ -24,7 +24,7 @@ function Suppliers() {
 
   const addSupplier = () => {
     axios
-      .post("http://127.0.0.1:8000/suppliers", {
+      .post("https://inventory-stock-management-system-40oz.onrender.com/suppliers", {
         name: supplierName,
         contact,
         email,

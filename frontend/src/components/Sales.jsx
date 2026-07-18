@@ -16,7 +16,7 @@ function Sales() {
 
   const loadProducts = () => {
     axios
-      .get("http://127.0.0.1:8000/products")
+      .get("https://inventory-stock-management-system-40oz.onrender.com/products")
       .then((response) => {
         setProducts(response.data);
       })
@@ -27,7 +27,7 @@ function Sales() {
 
   const loadSales = () => {
     axios
-      .get("http://127.0.0.1:8000/sales")
+      .get("https://inventory-stock-management-system-40oz.onrender.com/sales")
       .then((response) => {
         setSales(response.data);
       })
@@ -38,7 +38,7 @@ function Sales() {
 
   const addSale = () => {
     axios
-      .post("http://127.0.0.1:8000/sales", {
+      .post("https://inventory-stock-management-system-40oz.onrender.com/sales", {
         product_id: saleProductId,
         quantity: saleQuantity,
         selling_price: sellingPrice,

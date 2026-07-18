@@ -11,15 +11,15 @@ function Dashboard() {
   const loadDashboard = async () => {
     try {
       const productsResponse = await axios.get(
-        "http://127.0.0.1:8000/products"
+        "https://inventory-stock-management-system-40oz.onrender.com/products"
       );
 
       const purchasesResponse = await axios.get(
-        "http://127.0.0.1:8000/purchases"
+        "https://inventory-stock-management-system-40oz.onrender.com/purchases"
       );
 
       const salesResponse = await axios.get(
-        "http://127.0.0.1:8000/sales"
+        "https://inventory-stock-management-system-40oz.onrender.com/sales"
       );
 
       const products = productsResponse.data;

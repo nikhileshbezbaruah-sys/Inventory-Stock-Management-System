@@ -13,7 +13,7 @@ function Login({ onLogin }) {
 
     try {
       const res = await axios.post(
-        "http://127.0.0.1:8000/login",
+        "https://inventory-stock-management-system-40oz.onrender.com/login",
         {
           username,
           password,

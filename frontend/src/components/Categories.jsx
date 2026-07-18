@@ -11,7 +11,7 @@ function Categories() {
 
   const loadCategories = () => {
     axios
-      .get("http://127.0.0.1:8000/categories")
+      .get("https://inventory-stock-management-system-40oz.onrender.com/categories")
       .then((response) => {
         setCategories(response.data);
       })
@@ -22,7 +22,7 @@ function Categories() {
 
   const addCategory = () => {
     axios
-      .post("http://127.0.0.1:8000/categories", {
+      .post("https://inventory-stock-management-system-40oz.onrender.com/categories", {
         name: categoryName,
       })
       .then(() => {
